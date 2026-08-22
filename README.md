@@ -156,6 +156,10 @@ Then open the project notebook and run the cells to reproduce the data preproces
 
 ## Limitations
 
+### Computational Constraints
+
+A standard Logistic Regression model was initially considered for the project, but training became too computationally expensive given the size of the CICIDS2017 dataset. With millions of network flows and many features, the training time and resource requirements were too high for the available environment. SGDClassifier with a logistic loss function was used instead because it provides a more scalable approximation of Logistic Regression by training incrementally on smaller batches of data.
+
 ### Class Imbalance
 
 The CICIDS2017 dataset is highly imbalanced. Benign traffic and several common attack types make up most of the dataset, while some attack classes contain very few examples.
