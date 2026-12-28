@@ -121,16 +121,20 @@ The global analysis identifies which network features have the greatest influenc
 
 ## Technologies Used
 
-* Python
-* pandas
-* NumPy
-* scikit-learn
-* XGBoost
-* SHAP
-* Matplotlib
-* Seaborn
-* Joblib
-* Jupyter Notebook
+| Tool | Use |
+| --- | --- |
+| Python | Data processing, model training, and evaluation |
+| pandas | Loading and cleaning network traffic data |
+| NumPy | Numerical operations |
+| scikit-learn | Preprocessing, PCA, cross-validation, and evaluation metrics |
+| XGBoost | Intrusion detection classifier |
+| SHAP | Explaining model predictions |
+| Matplotlib | Plotting results |
+| Seaborn | Statistical visualizations |
+| Joblib | Saving and loading trained models |
+| Jupyter Notebook | Experiments and analysis |
+
+**Dataset:** CICIDS2017 
 
 ## Dataset Setup
 
